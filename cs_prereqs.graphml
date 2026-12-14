@@ -1,0 +1,282 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="directed">
+    <node id="CS 1200" />
+    <node id="CS 1210" />
+    <node id="CS 1700" />
+    <node id="CS 1720" />
+    <node id="CS 1802" />
+    <node id="CS 1800" />
+    <node id="CS 1990" />
+    <node id="CS 2001" />
+    <node id="CS 2000" />
+    <node id="CS 2100" />
+    <node id="CS 2101" />
+    <node id="ARTG 2260" />
+    <node id="CS 2386" />
+    <node id="ARTG 2262" />
+    <node id="CS 2484" />
+    <node id="CS 2535" />
+    <node id="CS 2545" />
+    <node id="CS 2700" />
+    <node id="MATH 1365" />
+    <node id="MATH 1465" />
+    <node id="CS 2701" />
+    <node id="CS 2800" />
+    <node id="CS 2963" />
+    <node id="CS 2990" />
+    <node id="CS 2991" />
+    <node id="CS 2992" />
+    <node id="CS 3000" />
+    <node id="EECE 2160" />
+    <node id="CS 3001" />
+    <node id="CS 3100" />
+    <node id="EECE 2560" />
+    <node id="CS 3101" />
+    <node id="CS 3200" />
+    <node id="DS 3000" />
+    <node id="CS 3250" />
+    <node id="MGSC 2301" />
+    <node id="CS 3386" />
+    <node id="CS 3484" />
+    <node id="CS 3520" />
+    <node id="CS 3620" />
+    <node id="ENGW 1111" />
+    <node id="ENGW 1102" />
+    <node id="CS 3650" />
+    <node id="CS 3800" />
+    <node id="CS 3990" />
+    <node id="CS 4050" />
+    <node id="CS 4097" />
+    <node id="CS 4100" />
+    <node id="MATH 2331" />
+    <node id="MATH 3081" />
+    <node id="DS 4400" />
+    <node id="CS 4120" />
+    <node id="CS 4130" />
+    <node id="DS 3500" />
+    <node id="CS 4150" />
+    <node id="CS 4160" />
+    <node id="CS 4180" />
+    <node id="CS 4220" />
+    <node id="CS 4300" />
+    <node id="MATH 1260" />
+    <node id="MATH 2341" />
+    <node id="CS 4350" />
+    <node id="ECON 2350" />
+    <node id="ENVR 2500" />
+    <node id="MATH 2280" />
+    <node id="PHTH 2210" />
+    <node id="PSYC 2320" />
+    <node id="CS 4360" />
+    <node id="CS 4400" />
+    <node id="CS 4410" />
+    <node id="CS 5400" />
+    <node id="CS 7400" />
+    <node id="CS 4500" />
+    <node id="CS 4520" />
+    <node id="CS 4530" />
+    <node id="CS 4535" />
+    <node id="CS 4545" />
+    <node id="CS 4550" />
+    <node id="CS 4610" />
+    <node id="CS 4700" />
+    <node id="CS 5600" />
+    <node id="CS 4730" />
+    <node id="CS 4805" />
+    <node id="CS 4810" />
+    <node id="CS 4820" />
+    <node id="CS 4830" />
+    <node id="CS 4850" />
+    <node id="CS 4970" />
+    <node id="CS 4971" />
+    <node id="CS 4973" />
+    <node id="CS 4990" />
+    <node id="CS 4991" />
+    <node id="CS 4992" />
+    <node id="CS 4998" />
+    <node id="CS 5003" />
+    <node id="CS 5001" />
+    <node id="CS 5002" />
+    <node id="CS 5004" />
+    <node id="CS 5005" />
+    <node id="CS 5008" />
+    <node id="CS 5009" />
+    <node id="CS 5011" />
+    <node id="CS 5010" />
+    <node id="CS 5047" />
+    <node id="CS 5097" />
+    <node id="CS 5100" />
+    <node id="CS 5131" />
+    <node id="CS 5130" />
+    <node id="CS 5150" />
+    <node id="CS 5170" />
+    <node id="CS 5800" />
+    <node id="CS 6140" />
+    <node id="CS 5180" />
+    <node id="CS 5200" />
+    <node id="CS 5250" />
+    <node id="CS 5310" />
+    <node id="CS 5330" />
+    <node id="CS 5335" />
+    <node id="CS 5340" />
+    <node id="CS 5345" />
+    <node id="CS 5347" />
+    <node id="CS 5350" />
+    <node id="CS 7800" />
+    <node id="CS 5500" />
+    <node id="CS 5520" />
+    <node id="CS 5540" />
+    <node id="CS 5610" />
+    <node id="CS 5700" />
+    <node id="CS 5850" />
+    <node id="CS 5963" />
+    <node id="CS 5964" />
+    <node id="CS 5965" />
+    <node id="CS 5976" />
+    <node id="CS 6120" />
+    <edge source="CS 1802" target="CS 1800" />
+    <edge source="CS 1800" target="CS 1802" />
+    <edge source="CS 1800" target="CS 2700" />
+    <edge source="CS 1800" target="CS 2800" />
+    <edge source="CS 1800" target="CS 3000" />
+    <edge source="CS 2001" target="CS 2000" />
+    <edge source="CS 2000" target="CS 2001" />
+    <edge source="CS 2000" target="CS 2100" />
+    <edge source="CS 2000" target="CS 2386" />
+    <edge source="CS 2000" target="CS 3200" />
+    <edge source="CS 2100" target="CS 2101" />
+    <edge source="CS 2100" target="CS 2386" />
+    <edge source="CS 2100" target="CS 2535" />
+    <edge source="CS 2100" target="CS 2700" />
+    <edge source="CS 2100" target="CS 2800" />
+    <edge source="CS 2100" target="CS 3000" />
+    <edge source="CS 2100" target="CS 3100" />
+    <edge source="CS 2100" target="CS 3200" />
+    <edge source="CS 2100" target="CS 3386" />
+    <edge source="CS 2100" target="CS 3484" />
+    <edge source="CS 2100" target="CS 3520" />
+    <edge source="CS 2100" target="CS 3620" />
+    <edge source="CS 2100" target="CS 3800" />
+    <edge source="CS 2101" target="CS 2100" />
+    <edge source="ARTG 2260" target="CS 2386" />
+    <edge source="CS 2386" target="CS 3386" />
+    <edge source="CS 2386" target="CS 4097" />
+    <edge source="CS 2386" target="CS 4850" />
+    <edge source="ARTG 2262" target="CS 2386" />
+    <edge source="CS 2700" target="CS 2701" />
+    <edge source="CS 2700" target="CS 4545" />
+    <edge source="MATH 1365" target="CS 2700" />
+    <edge source="MATH 1365" target="CS 2800" />
+    <edge source="MATH 1465" target="CS 2700" />
+    <edge source="CS 2701" target="CS 2700" />
+    <edge source="CS 2800" target="CS 4820" />
+    <edge source="CS 3000" target="CS 3001" />
+    <edge source="CS 3000" target="CS 4400" />
+    <edge source="CS 3000" target="CS 4545" />
+    <edge source="CS 3000" target="CS 4810" />
+    <edge source="CS 3000" target="CS 4820" />
+    <edge source="CS 3000" target="CS 4830" />
+    <edge source="CS 3000" target="CS 4973" />
+    <edge source="EECE 2160" target="CS 3000" />
+    <edge source="EECE 2160" target="CS 3800" />
+    <edge source="CS 3001" target="CS 3000" />
+    <edge source="CS 3100" target="CS 3101" />
+    <edge source="CS 3100" target="CS 3650" />
+    <edge source="CS 3100" target="CS 4130" />
+    <edge source="CS 3100" target="CS 4150" />
+    <edge source="CS 3100" target="CS 4160" />
+    <edge source="CS 3100" target="CS 4180" />
+    <edge source="CS 3100" target="CS 4220" />
+    <edge source="CS 3100" target="CS 4300" />
+    <edge source="CS 3100" target="CS 4360" />
+    <edge source="CS 3100" target="CS 4400" />
+    <edge source="CS 3100" target="CS 4500" />
+    <edge source="CS 3100" target="CS 4520" />
+    <edge source="CS 3100" target="CS 4530" />
+    <edge source="CS 3100" target="CS 4545" />
+    <edge source="CS 3100" target="CS 4550" />
+    <edge source="CS 3100" target="CS 4610" />
+    <edge source="CS 3100" target="CS 4973" />
+    <edge source="CS 3100" target="CS 4991" />
+    <edge source="CS 3100" target="CS 4992" />
+    <edge source="EECE 2560" target="CS 3100" />
+    <edge source="EECE 2560" target="CS 3200" />
+    <edge source="EECE 2560" target="CS 3650" />
+    <edge source="EECE 2560" target="CS 4300" />
+    <edge source="CS 3101" target="CS 3100" />
+    <edge source="DS 3000" target="CS 3250" />
+    <edge source="DS 3000" target="CS 4100" />
+    <edge source="DS 3000" target="CS 4160" />
+    <edge source="DS 3000" target="CS 4180" />
+    <edge source="DS 3000" target="CS 4220" />
+    <edge source="DS 3000" target="CS 4300" />
+    <edge source="DS 3000" target="CS 4350" />
+    <edge source="DS 3000" target="CS 4360" />
+    <edge source="DS 3000" target="CS 4610" />
+    <edge source="MGSC 2301" target="CS 3250" />
+    <edge source="MGSC 2301" target="CS 4350" />
+    <edge source="CS 3520" target="CS 4150" />
+    <edge source="CS 3520" target="CS 4850" />
+    <edge source="ENGW 1111" target="CS 3620" />
+    <edge source="ENGW 1111" target="CS 4500" />
+    <edge source="ENGW 1102" target="CS 3620" />
+    <edge source="ENGW 1102" target="CS 4500" />
+    <edge source="CS 3650" target="CS 4700" />
+    <edge source="CS 3650" target="CS 4730" />
+    <edge source="CS 3800" target="CS 4805" />
+    <edge source="CS 3800" target="CS 4991" />
+    <edge source="CS 3800" target="CS 4992" />
+    <edge source="MATH 2331" target="CS 4100" />
+    <edge source="MATH 2331" target="CS 4300" />
+    <edge source="MATH 2331" target="CS 4360" />
+    <edge source="MATH 2331" target="CS 5310" />
+    <edge source="MATH 2331" target="CS 5330" />
+    <edge source="MATH 3081" target="CS 4100" />
+    <edge source="MATH 3081" target="CS 4350" />
+    <edge source="DS 4400" target="CS 4120" />
+    <edge source="DS 3500" target="CS 4130" />
+    <edge source="DS 3500" target="CS 4160" />
+    <edge source="DS 3500" target="CS 4180" />
+    <edge source="DS 3500" target="CS 4220" />
+    <edge source="DS 3500" target="CS 4545" />
+    <edge source="DS 3500" target="CS 4550" />
+    <edge source="DS 3500" target="CS 4610" />
+    <edge source="DS 3500" target="CS 4973" />
+    <edge source="MATH 1260" target="CS 4300" />
+    <edge source="MATH 2341" target="CS 4300" />
+    <edge source="ECON 2350" target="CS 4350" />
+    <edge source="ENVR 2500" target="CS 4350" />
+    <edge source="MATH 2280" target="CS 4350" />
+    <edge source="PHTH 2210" target="CS 4350" />
+    <edge source="PSYC 2320" target="CS 4350" />
+    <edge source="CS 4400" target="CS 4410" />
+    <edge source="CS 5400" target="CS 4410" />
+    <edge source="CS 7400" target="CS 4410" />
+    <edge source="CS 5600" target="CS 4700" />
+    <edge source="CS 4970" target="CS 4971" />
+    <edge source="CS 5003" target="CS 5001" />
+    <edge source="CS 5001" target="CS 5003" />
+    <edge source="CS 5001" target="CS 5004" />
+    <edge source="CS 5001" target="CS 5008" />
+    <edge source="CS 5002" target="CS 5004" />
+    <edge source="CS 5002" target="CS 5008" />
+    <edge source="CS 5004" target="CS 5005" />
+    <edge source="CS 5004" target="CS 5400" />
+    <edge source="CS 5004" target="CS 5500" />
+    <edge source="CS 5005" target="CS 5004" />
+    <edge source="CS 5008" target="CS 5009" />
+    <edge source="CS 5009" target="CS 5008" />
+    <edge source="CS 5011" target="CS 5010" />
+    <edge source="CS 5010" target="CS 5011" />
+    <edge source="CS 5010" target="CS 5400" />
+    <edge source="CS 5010" target="CS 5500" />
+    <edge source="CS 5100" target="CS 5170" />
+    <edge source="CS 5131" target="CS 5130" />
+    <edge source="CS 5130" target="CS 5131" />
+    <edge source="CS 5800" target="CS 5170" />
+    <edge source="CS 5800" target="CS 5350" />
+    <edge source="CS 6140" target="CS 5170" />
+    <edge source="CS 7800" target="CS 5350" />
+  </graph>
+</graphml>
