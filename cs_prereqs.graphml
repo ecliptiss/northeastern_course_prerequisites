@@ -134,7 +134,6 @@
     <node id="CS 5964" />
     <node id="CS 5965" />
     <node id="CS 5976" />
-    <node id="CS 6120" />
     <edge source="CS 1802" target="CS 1800" />
     <edge source="CS 1800" target="CS 1802" />
     <edge source="CS 1800" target="CS 2700" />
