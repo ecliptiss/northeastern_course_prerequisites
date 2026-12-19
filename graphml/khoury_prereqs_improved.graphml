@@ -1,0 +1,1576 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d3" for="edge" attr.name="is_corequisite" attr.type="boolean" />
+  <key id="d2" for="node" attr.name="label" attr.type="string" />
+  <key id="d1" for="node" attr.name="course_code" attr.type="string" />
+  <key id="d0" for="node" attr.name="descendants" attr.type="long" />
+  <graph edgedefault="directed">
+    <node id="CS 1200">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 1200</data>
+    </node>
+    <node id="CS 1210">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 1210</data>
+    </node>
+    <node id="CS 1700">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 1700</data>
+    </node>
+    <node id="CS 1720">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 1720</data>
+    </node>
+    <node id="CS 1802">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 1802</data>
+    </node>
+    <node id="CS 1800">
+      <data key="d0">16</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 1800</data>
+    </node>
+    <node id="CS 1990">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 1990</data>
+    </node>
+    <node id="CS 2001">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 2001</data>
+    </node>
+    <node id="CS 2000">
+      <data key="d0">67</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 2000</data>
+    </node>
+    <node id="CS 2100">
+      <data key="d0">65</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 2100</data>
+    </node>
+    <node id="CS 2101">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 2101</data>
+    </node>
+    <node id="ARTG 2260">
+      <data key="d0">4</data>
+      <data key="d1">ARTG</data>
+      <data key="d2">ARTG 2260</data>
+    </node>
+    <node id="CS 2386">
+      <data key="d0">3</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 2386</data>
+    </node>
+    <node id="ARTG 2262">
+      <data key="d0">4</data>
+      <data key="d1">ARTG</data>
+      <data key="d2">ARTG 2262</data>
+    </node>
+    <node id="CS 2484">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 2484</data>
+    </node>
+    <node id="CS 2535">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 2535</data>
+    </node>
+    <node id="CS 2545">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 2545</data>
+    </node>
+    <node id="CS 2700">
+      <data key="d0">1</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 2700</data>
+    </node>
+    <node id="MATH 1365">
+      <data key="d0">5</data>
+      <data key="d1">MATH</data>
+      <data key="d2">MATH 1365</data>
+    </node>
+    <node id="MATH 1465">
+      <data key="d0">3</data>
+      <data key="d1">MATH</data>
+      <data key="d2">MATH 1465</data>
+    </node>
+    <node id="CS 2701">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 2701</data>
+    </node>
+    <node id="CS 2800">
+      <data key="d0">1</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 2800</data>
+    </node>
+    <node id="CS 2963">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 2963</data>
+    </node>
+    <node id="CS 2990">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 2990</data>
+    </node>
+    <node id="CS 2991">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 2991</data>
+    </node>
+    <node id="CS 2992">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 2992</data>
+    </node>
+    <node id="CS 3000">
+      <data key="d0">11</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 3000</data>
+    </node>
+    <node id="EECE 2160">
+      <data key="d0">17</data>
+      <data key="d1">EECE</data>
+      <data key="d2">EECE 2160</data>
+    </node>
+    <node id="CS 3001">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 3001</data>
+    </node>
+    <node id="CS 3100">
+      <data key="d0">27</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 3100</data>
+    </node>
+    <node id="EECE 2560">
+      <data key="d0">30</data>
+      <data key="d1">EECE</data>
+      <data key="d2">EECE 2560</data>
+    </node>
+    <node id="CS 3101">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 3101</data>
+    </node>
+    <node id="CS 3200">
+      <data key="d0">1</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 3200</data>
+    </node>
+    <node id="DS 3000">
+      <data key="d0">14</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 3000</data>
+    </node>
+    <node id="CS 3250">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 3250</data>
+    </node>
+    <node id="MGSC 2301">
+      <data key="d0">2</data>
+      <data key="d1">MGSC</data>
+      <data key="d2">MGSC 2301</data>
+    </node>
+    <node id="CS 3386">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 3386</data>
+    </node>
+    <node id="CS 3484">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 3484</data>
+    </node>
+    <node id="CS 3520">
+      <data key="d0">2</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 3520</data>
+    </node>
+    <node id="CS 3620">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 3620</data>
+    </node>
+    <node id="ENGW 1111">
+      <data key="d0">2</data>
+      <data key="d1">ENGW</data>
+      <data key="d2">ENGW 1111</data>
+    </node>
+    <node id="ENGW 1102">
+      <data key="d0">2</data>
+      <data key="d1">ENGW</data>
+      <data key="d2">ENGW 1102</data>
+    </node>
+    <node id="CS 3650">
+      <data key="d0">5</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 3650</data>
+    </node>
+    <node id="CS 3800">
+      <data key="d0">5</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 3800</data>
+    </node>
+    <node id="CS 3990">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 3990</data>
+    </node>
+    <node id="CS 4050">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4050</data>
+    </node>
+    <node id="CS 4097">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4097</data>
+    </node>
+    <node id="CS 4100">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4100</data>
+    </node>
+    <node id="MATH 2331">
+      <data key="d0">10</data>
+      <data key="d1">MATH</data>
+      <data key="d2">MATH 2331</data>
+    </node>
+    <node id="MATH 3081">
+      <data key="d0">7</data>
+      <data key="d1">MATH</data>
+      <data key="d2">MATH 3081</data>
+    </node>
+    <node id="DS 4400">
+      <data key="d0">4</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 4400</data>
+    </node>
+    <node id="CS 4120">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4120</data>
+    </node>
+    <node id="CS 4130">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4130</data>
+    </node>
+    <node id="DS 3500">
+      <data key="d0">11</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 3500</data>
+    </node>
+    <node id="CS 4150">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4150</data>
+    </node>
+    <node id="CS 4160">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4160</data>
+    </node>
+    <node id="CS 4180">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4180</data>
+    </node>
+    <node id="CS 4220">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4220</data>
+    </node>
+    <node id="CS 4300">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4300</data>
+    </node>
+    <node id="MATH 1260">
+      <data key="d0">1</data>
+      <data key="d1">MATH</data>
+      <data key="d2">MATH 1260</data>
+    </node>
+    <node id="MATH 2341">
+      <data key="d0">1</data>
+      <data key="d1">MATH</data>
+      <data key="d2">MATH 2341</data>
+    </node>
+    <node id="CS 4350">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4350</data>
+    </node>
+    <node id="ECON 2350">
+      <data key="d0">1</data>
+      <data key="d1">ECON</data>
+      <data key="d2">ECON 2350</data>
+    </node>
+    <node id="ENVR 2500">
+      <data key="d0">1</data>
+      <data key="d1">ENVR</data>
+      <data key="d2">ENVR 2500</data>
+    </node>
+    <node id="MATH 2280">
+      <data key="d0">1</data>
+      <data key="d1">MATH</data>
+      <data key="d2">MATH 2280</data>
+    </node>
+    <node id="PHTH 2210">
+      <data key="d0">1</data>
+      <data key="d1">PHTH</data>
+      <data key="d2">PHTH 2210</data>
+    </node>
+    <node id="PSYC 2320">
+      <data key="d0">1</data>
+      <data key="d1">PSYC</data>
+      <data key="d2">PSYC 2320</data>
+    </node>
+    <node id="CS 4360">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4360</data>
+    </node>
+    <node id="CS 4400">
+      <data key="d0">1</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4400</data>
+    </node>
+    <node id="CS 4410">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4410</data>
+    </node>
+    <node id="CS 5400">
+      <data key="d0">1</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5400</data>
+    </node>
+    <node id="CS 7400">
+      <data key="d0">1</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 7400</data>
+    </node>
+    <node id="CS 4500">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4500</data>
+    </node>
+    <node id="CS 4520">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4520</data>
+    </node>
+    <node id="CS 4530">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4530</data>
+    </node>
+    <node id="CS 4535">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4535</data>
+    </node>
+    <node id="CS 4545">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4545</data>
+    </node>
+    <node id="CS 4550">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4550</data>
+    </node>
+    <node id="CS 4610">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4610</data>
+    </node>
+    <node id="CS 4700">
+      <data key="d0">2</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4700</data>
+    </node>
+    <node id="CS 5600">
+      <data key="d0">3</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5600</data>
+    </node>
+    <node id="CS 4730">
+      <data key="d0">2</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4730</data>
+    </node>
+    <node id="CS 4805">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4805</data>
+    </node>
+    <node id="CS 4810">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4810</data>
+    </node>
+    <node id="CS 4820">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4820</data>
+    </node>
+    <node id="CS 4830">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4830</data>
+    </node>
+    <node id="CS 4850">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4850</data>
+    </node>
+    <node id="CS 4970">
+      <data key="d0">1</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4970</data>
+    </node>
+    <node id="CS 4971">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4971</data>
+    </node>
+    <node id="CS 4973">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4973</data>
+    </node>
+    <node id="CS 4990">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4990</data>
+    </node>
+    <node id="CS 4991">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4991</data>
+    </node>
+    <node id="CS 4992">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4992</data>
+    </node>
+    <node id="CS 4998">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 4998</data>
+    </node>
+    <node id="CS 5003">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5003</data>
+    </node>
+    <node id="CS 5001">
+      <data key="d0">7</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5001</data>
+    </node>
+    <node id="CS 5002">
+      <data key="d0">7</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5002</data>
+    </node>
+    <node id="CS 5004">
+      <data key="d0">3</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5004</data>
+    </node>
+    <node id="CS 5005">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5005</data>
+    </node>
+    <node id="CS 5008">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5008</data>
+    </node>
+    <node id="CS 5009">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5009</data>
+    </node>
+    <node id="CS 5011">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5011</data>
+    </node>
+    <node id="CS 5010">
+      <data key="d0">3</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5010</data>
+    </node>
+    <node id="CS 5047">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5047</data>
+    </node>
+    <node id="CS 5097">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5097</data>
+    </node>
+    <node id="CS 5100">
+      <data key="d0">1</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5100</data>
+    </node>
+    <node id="CS 5131">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5131</data>
+    </node>
+    <node id="CS 5130">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5130</data>
+    </node>
+    <node id="CS 5150">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5150</data>
+    </node>
+    <node id="CS 5170">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5170</data>
+    </node>
+    <node id="CS 5800">
+      <data key="d0">3</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5800</data>
+    </node>
+    <node id="CS 6140">
+      <data key="d0">2</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 6140</data>
+    </node>
+    <node id="CS 5180">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5180</data>
+    </node>
+    <node id="CS 5200">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5200</data>
+    </node>
+    <node id="CS 5250">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5250</data>
+    </node>
+    <node id="CS 5310">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5310</data>
+    </node>
+    <node id="CS 5330">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5330</data>
+    </node>
+    <node id="CS 5335">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5335</data>
+    </node>
+    <node id="CS 5340">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5340</data>
+    </node>
+    <node id="CS 5345">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5345</data>
+    </node>
+    <node id="CS 5347">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5347</data>
+    </node>
+    <node id="CS 5350">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5350</data>
+    </node>
+    <node id="CS 7800">
+      <data key="d0">1</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 7800</data>
+    </node>
+    <node id="CS 5500">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5500</data>
+    </node>
+    <node id="CS 5520">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5520</data>
+    </node>
+    <node id="CS 5540">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5540</data>
+    </node>
+    <node id="CS 5610">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5610</data>
+    </node>
+    <node id="CS 5700">
+      <data key="d0">2</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5700</data>
+    </node>
+    <node id="CS 5850">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5850</data>
+    </node>
+    <node id="CS 5963">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5963</data>
+    </node>
+    <node id="CS 5964">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5964</data>
+    </node>
+    <node id="CS 5965">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5965</data>
+    </node>
+    <node id="CS 5976">
+      <data key="d0">0</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 5976</data>
+    </node>
+    <node id="CY 2550">
+      <data key="d0">3</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 2550</data>
+    </node>
+    <node id="CY 2990">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 2990</data>
+    </node>
+    <node id="CY 2991">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 2991</data>
+    </node>
+    <node id="CY 3740">
+      <data key="d0">1</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 3740</data>
+    </node>
+    <node id="CY 3990">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 3990</data>
+    </node>
+    <node id="CY 4100">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 4100</data>
+    </node>
+    <node id="CY 4170">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 4170</data>
+    </node>
+    <node id="CS 3700">
+      <data key="d0">2</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 3700</data>
+    </node>
+    <node id="CY 4740">
+      <data key="d0">1</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 4740</data>
+    </node>
+    <node id="CY 4760">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 4760</data>
+    </node>
+    <node id="CY 4770">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 4770</data>
+    </node>
+    <node id="CY 4775">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 4775</data>
+    </node>
+    <node id="CY 4930">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 4930</data>
+    </node>
+    <node id="CY 4970">
+      <data key="d0">1</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 4970</data>
+    </node>
+    <node id="CY 4971">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 4971</data>
+    </node>
+    <node id="CY 4973">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 4973</data>
+    </node>
+    <node id="CY 5001">
+      <data key="d0">4</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 5001</data>
+    </node>
+    <node id="CY 5003">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 5003</data>
+    </node>
+    <node id="CY 5010">
+      <data key="d0">8</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 5010</data>
+    </node>
+    <node id="CY 5065">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 5065</data>
+    </node>
+    <node id="CY 5120">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 5120</data>
+    </node>
+    <node id="CY 5130">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 5130</data>
+    </node>
+    <node id="CY 5150">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 5150</data>
+    </node>
+    <node id="CY 5200">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 5200</data>
+    </node>
+    <node id="CY 5210">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 5210</data>
+    </node>
+    <node id="CY 5240">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 5240</data>
+    </node>
+    <node id="CY 5250">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 5250</data>
+    </node>
+    <node id="CY 5770">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 5770</data>
+    </node>
+    <node id="CY 5976">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 5976</data>
+    </node>
+    <node id="CY 5984">
+      <data key="d0">0</data>
+      <data key="d1">CY</data>
+      <data key="d2">CY 5984</data>
+    </node>
+    <node id="DS 1300">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 1300</data>
+    </node>
+    <node id="DS 1990">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 1990</data>
+    </node>
+    <node id="DS 2990">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 2990</data>
+    </node>
+    <node id="DS 2991">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 2991</data>
+    </node>
+    <node id="DS 3050">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 3050</data>
+    </node>
+    <node id="DS 3990">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 3990</data>
+    </node>
+    <node id="DS 4200">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 4200</data>
+    </node>
+    <node id="DS 4300">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 4300</data>
+    </node>
+    <node id="DS 4420">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 4420</data>
+    </node>
+    <node id="DS 4440">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 4440</data>
+    </node>
+    <node id="DS 4535">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 4535</data>
+    </node>
+    <node id="DS 4970">
+      <data key="d0">1</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 4970</data>
+    </node>
+    <node id="DS 4971">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 4971</data>
+    </node>
+    <node id="DS 4973">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 4973</data>
+    </node>
+    <node id="DS 4990">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 4990</data>
+    </node>
+    <node id="DS 4991">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 4991</data>
+    </node>
+    <node id="DS 4992">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 4992</data>
+    </node>
+    <node id="DS 4996">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 4996</data>
+    </node>
+    <node id="DS 4997">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 4997</data>
+    </node>
+    <node id="DS 4998">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 4998</data>
+    </node>
+    <node id="DS 5010">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 5010</data>
+    </node>
+    <node id="DS 5020">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 5020</data>
+    </node>
+    <node id="DS 5110">
+      <data key="d0">1</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 5110</data>
+    </node>
+    <node id="DS 5220">
+      <data key="d0">1</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 5220</data>
+    </node>
+    <node id="DS 5230">
+      <data key="d0">1</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 5230</data>
+    </node>
+    <node id="DS 5500">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 5500</data>
+    </node>
+    <node id="EECE 7205">
+      <data key="d0">1</data>
+      <data key="d1">EECE</data>
+      <data key="d2">EECE 7205</data>
+    </node>
+    <node id="EECE 5644">
+      <data key="d0">1</data>
+      <data key="d1">EECE</data>
+      <data key="d2">EECE 5644</data>
+    </node>
+    <node id="CS 6220">
+      <data key="d0">1</data>
+      <data key="d1">CS</data>
+      <data key="d2">CS 6220</data>
+    </node>
+    <node id="IE 7275">
+      <data key="d0">1</data>
+      <data key="d1">IE</data>
+      <data key="d2">IE 7275</data>
+    </node>
+    <node id="DS 5983">
+      <data key="d0">0</data>
+      <data key="d1">DS</data>
+      <data key="d2">DS 5983</data>
+    </node>
+    <edge source="CS 1802" target="CS 1800">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 1800" target="CS 1802">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 1800" target="CS 2700">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 1800" target="CS 2800">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 1800" target="CS 3000">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2001" target="CS 2000">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 2000" target="CS 2001">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 2000" target="CS 2100">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2000" target="CS 2386">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2000" target="CS 3200">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2100" target="CS 2101">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 2100" target="CS 2386">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2100" target="CS 2535">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2100" target="CS 2700">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2100" target="CS 2800">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2100" target="CS 3000">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2100" target="CS 3100">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2100" target="CS 3200">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2100" target="CS 3386">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2100" target="CS 3484">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2100" target="CS 3520">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2100" target="CS 3620">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2100" target="CS 3800">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2100" target="CY 2550">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2100" target="DS 3000">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2100" target="DS 3500">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2100" target="DS 4200">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2101" target="CS 2100">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="ARTG 2260" target="CS 2386">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2386" target="CS 3386">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2386" target="CS 4097">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2386" target="CS 4850">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="ARTG 2262" target="CS 2386">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2700" target="CS 2701">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 2700" target="CS 4545">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="MATH 1365" target="CS 2700">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="MATH 1365" target="CS 2800">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="MATH 1465" target="CS 2700">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 2701" target="CS 2700">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 2800" target="CS 4820">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3000" target="CS 3001">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 3000" target="CS 4400">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3000" target="CS 4545">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3000" target="CS 4810">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3000" target="CS 4820">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3000" target="CS 4830">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3000" target="CS 4973">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3000" target="CY 4770">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3000" target="CY 4775">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3000" target="CY 4973">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3000" target="DS 4973">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="EECE 2160" target="CS 3000">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="EECE 2160" target="CS 3800">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3001" target="CS 3000">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 3100" target="CS 3101">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 3100" target="CS 3650">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3100" target="CS 4130">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3100" target="CS 4150">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3100" target="CS 4160">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3100" target="CS 4180">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3100" target="CS 4220">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3100" target="CS 4300">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3100" target="CS 4360">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3100" target="CS 4400">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3100" target="CS 4500">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3100" target="CS 4520">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3100" target="CS 4530">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3100" target="CS 4545">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3100" target="CS 4550">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3100" target="CS 4610">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3100" target="CS 4973">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3100" target="CS 4991">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3100" target="CS 4992">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3100" target="CY 4973">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3100" target="DS 4300">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3100" target="DS 4973">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="EECE 2560" target="CS 3100">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="EECE 2560" target="CS 3200">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="EECE 2560" target="CS 3650">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="EECE 2560" target="CS 4300">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3101" target="CS 3100">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 3200" target="DS 4300">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3000" target="CS 3250">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3000" target="CS 4100">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3000" target="CS 4160">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3000" target="CS 4180">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3000" target="CS 4220">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3000" target="CS 4300">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3000" target="CS 4350">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3000" target="CS 4360">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3000" target="CS 4610">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3000" target="DS 4400">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="MGSC 2301" target="CS 3250">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="MGSC 2301" target="CS 4350">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3520" target="CS 4150">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3520" target="CS 4850">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="ENGW 1111" target="CS 3620">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="ENGW 1111" target="CS 4500">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="ENGW 1102" target="CS 3620">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="ENGW 1102" target="CS 4500">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3650" target="CS 4700">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3650" target="CS 4730">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3650" target="CY 3740">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3800" target="CS 4805">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3800" target="CS 4991">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3800" target="CS 4992">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3800" target="CY 4770">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3800" target="CY 4775">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="MATH 2331" target="CS 4100">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="MATH 2331" target="CS 4300">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="MATH 2331" target="CS 4360">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="MATH 2331" target="CS 5310">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="MATH 2331" target="CS 5330">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="MATH 2331" target="DS 4400">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="MATH 3081" target="CS 4100">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="MATH 3081" target="CS 4350">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="MATH 3081" target="DS 4400">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 4400" target="CS 4120">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 4400" target="CY 4100">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 4400" target="DS 4420">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 4400" target="DS 4440">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3500" target="CS 4130">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3500" target="CS 4160">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3500" target="CS 4180">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3500" target="CS 4220">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3500" target="CS 4545">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3500" target="CS 4550">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3500" target="CS 4610">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3500" target="CS 4973">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3500" target="CY 4973">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3500" target="DS 4300">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 3500" target="DS 4973">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="MATH 1260" target="CS 4300">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="MATH 2341" target="CS 4300">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="ECON 2350" target="CS 4350">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="ENVR 2500" target="CS 4350">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="MATH 2280" target="CS 4350">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="PHTH 2210" target="CS 4350">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="PSYC 2320" target="CS 4350">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 4400" target="CS 4410">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 5400" target="CS 4410">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 7400" target="CS 4410">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 4700" target="CY 4740">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 5600" target="CS 4700">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 4730" target="CY 4740">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 4970" target="CS 4971">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 5003" target="CS 5001">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 5001" target="CS 5003">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 5001" target="CS 5004">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 5001" target="CS 5008">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 5002" target="CS 5004">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 5002" target="CS 5008">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 5004" target="CS 5005">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 5004" target="CS 5400">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 5004" target="CS 5500">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 5005" target="CS 5004">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 5008" target="CS 5009">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 5009" target="CS 5008">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 5011" target="CS 5010">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 5010" target="CS 5011">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 5010" target="CS 5400">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 5010" target="CS 5500">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 5100" target="CS 5170">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 5131" target="CS 5130">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 5130" target="CS 5131">
+      <data key="d3">True</data>
+    </edge>
+    <edge source="CS 5800" target="CS 5170">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 5800" target="CS 5350">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 5800" target="DS 5500">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 6140" target="CS 5170">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 6140" target="DS 5500">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 7800" target="CS 5350">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 5700" target="CY 4740">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CY 2550" target="CY 5200">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CY 2550" target="CY 5210">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CY 2550" target="CY 5240">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CY 3740" target="CY 4930">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 3700" target="CY 4740">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CY 4740" target="CY 4930">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CY 4970" target="CY 4971">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CY 5001" target="CY 5120">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CY 5001" target="CY 5130">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CY 5001" target="CY 5150">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CY 5001" target="CY 5770">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CY 5010" target="CY 5065">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CY 5010" target="CY 5120">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CY 5010" target="CY 5130">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CY 5010" target="CY 5150">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CY 5010" target="CY 5200">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CY 5010" target="CY 5210">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CY 5010" target="CY 5240">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CY 5010" target="CY 5770">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 4970" target="DS 4971">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 5110" target="DS 5500">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 5220" target="DS 5500">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="DS 5230" target="DS 5500">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="EECE 7205" target="DS 5500">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="EECE 5644" target="DS 5500">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="CS 6220" target="DS 5500">
+      <data key="d3">False</data>
+    </edge>
+    <edge source="IE 7275" target="DS 5500">
+      <data key="d3">False</data>
+    </edge>
+  </graph>
+</graphml>
